@@ -6,3 +6,5 @@ It is easy to build, try and modify pipeline of sufficient "black boxes" bash sh
 
 3. Try everything. Don't wait for papers/prepared implementation/literature review. 
 Working code, iterative development, tried hypothesis is more than study months, write one week.
+
+4. Simulation is your bro, but Gazeebo become dumb-dumb after the update.
